@@ -8,12 +8,12 @@
   .rec-indicator {
     position: absolute;
     top: 20px;
-    right: 25px;
+    right: 35px;
   }
 
   .decorated_zone::after {
     top: 20px;
-    right: 8px;
+    right: 20px;
   }
 
   .decorated_zone::before {
@@ -24,7 +24,7 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr min-content 1fr;
-    padding: 10px;
+    padding: 20px;
   }
   .header__theme-menu {
     grid-column: 2;
@@ -41,7 +41,7 @@
 
   .text.main_text {
     max-width: 22.75em;
-    justify-self: end;
+    margin-bottom: -3px;
   }
   /*Конец шапки*/
 
@@ -57,7 +57,7 @@
   /*Конец общих условий*/
   .greteer_content {
     display: grid;
-    gap: 10px;
+    gap: 9.5px;
   }
   .content {
     display: grid;

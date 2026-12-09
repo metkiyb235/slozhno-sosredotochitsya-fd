@@ -5,7 +5,12 @@
   background-color: var(--bg-color);
   display: grid;
   gap: var(--distance-element);
-  padding: 0 10px 0 10px;
+}
+
+.header,
+.content,
+.content_end {
+  padding-inline: 10px;
 }
 
 p,
@@ -27,7 +32,7 @@ button {
 .rec-indicator {
   position: absolute;
   top: 10px;
-  right: 15px;
+  right: 25px;
   font-family: "IBM Plex mono", sans-serif;
   font-size: 18px;
   font-weight: 400;
@@ -59,7 +64,7 @@ button {
   content: "";
   position: absolute;
   top: 10px;
-  right: 0;
+  right: 10px;
   width: 25px;
   height: 25px;
   border-right: 1px solid var(--content-heading-color);
@@ -69,7 +74,7 @@ button {
 .decorated_zone::before {
   content: "";
   position: absolute;
-  left: 0;
+  left: 10px;
   bottom: 10px;
   width: 25px;
   height: 25px;
@@ -79,7 +84,7 @@ button {
 
 .header__theme-menu {
   justify-self: end;
-  align-self: end;
+  align-self: center;
 }
 
 .header__theme-menu-list {

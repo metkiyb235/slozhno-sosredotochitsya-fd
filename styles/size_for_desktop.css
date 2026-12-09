@@ -7,23 +7,23 @@
   .rec-indicator {
     position: absolute;
     top: 20px;
-    right: 25px;
+    right: 35px;
   }
 
   .decorated_zone::after {
     top: 20px;
-    right: 10px;
+    right: 20px;
   }
 
   .decorated_zone::before {
-    left: 10px;
+    left: 20px;
     bottom: 20px;
   }
   .header {
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr min-content 1fr;
-    padding: 20px 10px 0;
+    padding: 18px 20px 10px 20px;
   }
 
   .header__theme-menu {
@@ -46,8 +46,7 @@
   .text.main_text {
     max-width: 491px;
     justify-self: end;
-
-    margin-bottom: 30px;
+    margin-bottom: 20px;
   }
   /*Конец шапки*/
 
