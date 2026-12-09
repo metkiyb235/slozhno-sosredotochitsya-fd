@@ -1,3 +1,7 @@
+body {
+  margin: 0;
+}
+
 .page {
   background-image: var(--bg-image);
   background-attachment: fixed;
