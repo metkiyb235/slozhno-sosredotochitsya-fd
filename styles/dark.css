@@ -4,28 +4,28 @@
 
 :root.theme-dark {
   --bg-image: url(../images/cover-image-dark.png);
-  --bg-color:rgb(0, 0, 40);
+  --bg-color: rgb(0, 0, 40);
   --text-menu-color: #ff0070;
   --main-heading-color: #db00ff;
   --accent-color: #ff0070;
   --main-text-color: #000028;
   --text-bg-color: #ff0070;
-  --content-heading-color: #FF0070;
-  --content-border-hover-color:#FF007066;
+  --content-heading-color: #ff0070;
+  --content-border-hover-color: #ff007066;
   --content-text-color: #f1b2ce;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --bg-image: url(../images/cover-image-dark.png);
-    --bg-color:rgb(0, 0, 40);
+    --bg-color: rgb(0, 0, 40);
     --text-menu-color: #ff0070;
     --main-heading-color: #db00ff;
     --accent-color: #ff0070;
     --main-text-color: #000028;
     --text-bg-color: #ff0070;
-    --content-heading-color: #FF0070;
-    --content-border-hover-color:#FF007066;
+    --content-heading-color: #ff0070;
+    --content-border-hover-color: #ff007066;
     --content-text-color: #f1b2ce;
   }
   .rec-indicator {

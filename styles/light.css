@@ -7,7 +7,7 @@
   --main-text-color: #353430;
   --text-bg-color: #ff8dcb;
   --content-heading-color: #353430;
-  --content-border-hover-color:#35343066;
+  --content-border-hover-color: #35343066;
   --content-text-color: #353430;
 }
 
@@ -25,7 +25,7 @@
     --main-text-color: #353430;
     --text-bg-color: #ff8dcb;
     --content-heading-color: #353430;
-    --content-border-hover-color:#35343066;
+    --content-border-hover-color: #35343066;
     --content-text-color: #353430;
   }
   .rec-indicator {
