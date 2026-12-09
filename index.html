@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="color-scheme" content="dark light"/>
+    <meta name="color-scheme" content="dark light" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="./images/favicon.ico" sizes="32x32"/>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -13,7 +13,6 @@
     <link rel="stylesheet" href="./styles/style.css" />
     <link rel="stylesheet" href="./styles/dark.css" />
     <link rel="stylesheet" href="./styles/light.css" />
-    <link rel="stylesheet" href="./styles/classic_size.css" />
     <link rel="stylesheet" href="./styles/size_for_tablet.css" />
     <link rel="stylesheet" href="./styles/size_for_desktop.css" />
     <title>Сложно сосредоточиться</title>
@@ -49,15 +48,18 @@
         </ul>
       </nav>
       <h1 class="main_heading">no focus</h1>
-      <p class="text main_text">
-        Что делать, когда не можешь делать ничего <br />
-        Или почему нам так сложно сконцентрироваться, особенно когда очень надо
-      </p>
+      <div class="subtitle_heading main_text">
+        <p>Что делать, когда не можешь делать ничего</p>
+        <p>
+          Или почему нам так сложно сконцентрироваться, особенно когда очень
+          надо
+        </p>
+      </div>
     </header>
     <main class="content">
-      <section class="content_text greeter">
+      <section class="content_text column_table">
         <h2 class="content_heading">Почему сосредоточиться так сложно</h2>
-        <div class="greteer_content">
+        <div class="cards-list">
           <h3 class="subtitle_heading">Многозадачность</h3>
           <p class="text">
             Особенно сложно сосредоточиться, когда задач много и все они —
@@ -86,13 +88,13 @@
         </div>
       </section>
 
-      <section class="content_text average">
-        <h2 class="content_heading average">
+      <section class="content_text attention">
+        <h2 class="content_heading attention">
           Что снижает концентрацию внимания?
         </h2>
-        <div class="content_for_fullHD">
-          <div class="text_one">
-            <h3 class="subtitle_heading average">Концентрация</h3>
+        <div class="cards-list cards-list_columns">
+          <div class="card">
+            <h3 class="subtitle_heading attention">Концентрация</h3>
             <p class="text">
               Как концентрация может снижаться из-за… концентрации? Любая
               стрессовая ситуация (и резко меняющийся мир в целом) заставляет
@@ -102,7 +104,7 @@
               может не выдержать, если не давать ей отдохнуть.
             </p>
           </div>
-          <div class="text_two">
+          <div class="card">
             <h3 class="subtitle_heading">Еда</h3>
             <p class="text">
               «Быстрые углеводы» — сахар, белый хлеб, сладости — молниеносно
@@ -113,8 +115,8 @@
               хотим ещё больше быстрых углеводов.
             </p>
           </div>
-          <div class="text_three">
-            <h3 class="subtitle_heading">Гаджеты</h3>
+          <div class="card">
+            <h3 class="content_with_large subtitle_heading">Гаджеты</h3>
             <p class="text">
               Да-да, это та самая ситуация, когда на экране ноутбука — код, в
               наушниках — подкаст, а на компьютере фоном — ещё и видео с
@@ -128,17 +130,17 @@
         </div>
       </section>
 
-      <section class="content_text ending">
-        <h2 class="content_heading ending">
+      <section class="content_text concentration">
+        <h2 class="content_heading concentration">
           Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх
           секунд)
         </h2>
-        <div class="content_with_large">
-          <h2 class="advice ending">
+        <div class="cards-list">
+          <h3 class="subtitle_heading advice">
             5 простых (на самом деле не очень) советов
-          </h2>
-          <h3 class="subtitle_heading ending">Представьте небо и облака</h3>
-          <p class="text ending">
+          </h3>
+          <h4 class="subtitle_heading point">Представьте небо и облака</h4>
+          <p class="text concentration">
             Или листья в ручье. Тут дело в лёгкой медитации, которая помогает
             успокоиться. Ведь часто именно тревожные мысли о сложных задачах как
             раз и мешают эти сложные задачи делать. В такие моменты можно
@@ -148,14 +150,14 @@
             вернуться в настоящий момент, а не волноваться о потенциальных
             проблемах из будущего.
           </p>
-          <h3 class="subtitle_heading">Включите музыку</h3>
+          <h4 class="subtitle_heading point">Включите музыку</h4>
           <p class="text">
             Но не любую, и не любимую. Любимая может быть связана с сильными
             положительными эмоциями, которые тоже очень сильно отвлекают.
             Подойдёт тихая, спокойная, умеренно-ритмичная. Можно вообще
             попробовать включить плейлист с «белым шумом» или нейромузыкой.
           </p>
-          <h3 class="subtitle_heading">Прогуляйтесь</h3>
+          <h4 class="subtitle_heading point">Прогуляйтесь</h4>
           <p class="text">
             Или даже пробегитесь. Лучше найти парк или лес: один эксперимент
             показал, что созерцание природы повышает концентрацию, в то время
@@ -164,14 +166,14 @@
             в мозг поступит ещё больше кислорода и он будет лучше работать. Но и
             простая двадцатиминутная прогулка — тоже отличный вариант.
           </p>
-          <h3 class="subtitle_heading">Хорошо ешьте</h3>
+          <h4 class="subtitle_heading point">Хорошо ешьте</h4>
           <p class="text">
             Мы — не ваша бабушка, но это правда важно. Выбирайте продукты,
             которые препятствуют резким скачкам сахара в крови. Например, с
             высоким содержанием клетчатки: овощи, ягоды, бобовые (нут, чечевица,
             фасоль), коричневый рис, хлеб из цельнозерновой пшеницы.
           </p>
-          <h3 class="subtitle_heading">Читайте</h3>
+          <h4 class="subtitle_heading point">Читайте</h4>
           <p class="text">
             Настоящие бумажные книги. Это правда помогает с концентрацией: чтобы
             прочитать пост в соцсети, достаточно нескольких минут или даже
@@ -180,22 +182,22 @@
           </p>
         </div>
       </section>
-    <section class="content_image">
-      <h2 class="advice footer">А можно в картинках?</h2>
-      <div class="images">
-        <img src="./images/sunset.png" alt="закат, прячуйщийся за горами" />
-        <img
-          src="./images/ice-cream.png"
-          alt="мороженное с персонажами, ввиде фруктов"
-        />
-        <img src="./images/tape.png" alt="пленочная касета" />
-        <img src="./images/books.png" alt="стопка книг" />
-        <img src="./images/street.png" alt="улица" />
-      </div>
-    </section>
-</main>
+      <section class="content_image">
+        <h2 class="subtitle_heading">А можно в картинках?</h2>
+        <div class="images">
+          <img src="./images/sunset.png" alt="закат, прячуйщийся за горами" />
+          <img
+            src="./images/ice-cream.png"
+            alt="мороженное с персонажами, ввиде фруктов"
+          />
+          <img src="./images/tape.png" alt="пленочная касета" />
+          <img src="./images/books.png" alt="стопка книг" />
+          <img src="./images/street.png" alt="улица" />
+        </div>
+      </section>
+    </main>
     <footer class="content_end decorated_zone">
-      <h1 class="main_footer">focus</h1>
+      <h2 class="main_footer">focus</h2>
     </footer>
   </body>
 </html>

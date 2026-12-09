@@ -5,6 +5,8 @@
   background-color: var(--bg-color);
   display: grid;
   gap: var(--distance-element);
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
 .header,
@@ -12,13 +14,13 @@
 .content_end {
   padding-inline: 10px;
 }
-
-p,
-h2,
-h3,
-button {
+.rec-indicator,
+.header__theme-menu-button,
+.subtitle_heading,
+.text,
+.content_heading {
   font-size: 18px;
-  font-family: "IBM Plex mono", sans-serif;
+  font-family: var(--font-family-style);
 }
 
 .header {
@@ -33,8 +35,6 @@ button {
   position: absolute;
   top: 10px;
   right: 25px;
-  font-family: "IBM Plex mono", sans-serif;
-  font-size: 18px;
   font-weight: 400;
   letter-spacing: 0.08em;
   color: #ff0070;
@@ -95,41 +95,35 @@ button {
 }
 
 .header__theme-menu-button {
-  font-family: "IBM Plex mono", sans-serif;
   text-transform: lowercase;
   background-color: transparent;
   color: var(--text-menu-color);
   border: var(--text-menu-color);
   padding: 1.5px 13px;
+  cursor: pointer;
 }
 
 .header__theme-menu-button_active {
   border: 1px solid var(--content-heading-color);
+  pointer-events: none;
 }
 
 .header__theme-menu-button:hover {
-  border: 1px solid var(--content-heading-color);
+  border: 1px solid var(--content-border-hover-color);
 }
 
 .header__theme-menu-button:focus {
   border-bottom: 1px solid var(--content-heading-color);
+  outline: none;
 }
 
 .main_heading {
-  font-family: "IBM Plex mono", monospace;
-  align-self: center;
+  font-family: var(--font-family-style);
   font-size: var(--height-size);
   text-shadow: 4px 4px 0 var(--accent-color);
   font-weight: 700;
   line-height: 82.5%;
   color: var(--main-heading-color);
-}
-
-.text.main_text {
-  color: var(--main-text-color);
-  background-color: var(--text-bg-color);
-  font-weight: 700;
-  line-height: 23.4px;
 }
 
 /*Кончилась шапка*/
@@ -139,25 +133,22 @@ button {
   gap: 10px;
 }
 
+.cards-list{
+  display: grid;
+  gap: 10px;
+}
+
 .content_text:not(:last-child) {
   margin-bottom: var(--margin-content-bottom-text);
 }
 
-.greteer_content,
-.content_text.ending,
-.content_text.average {
-  display: grid;
+.cards-list,
+.content_text.concentration,
+.content_text.attention {
   gap: 10px;
 }
 
-.content_for_fullHD {
-  display: grid;
-  gap: 10px;
-}
-
-.text_one,
-.text_two,
-.text_three {
+.card {
   display: grid;
   gap: 10px;
 }
@@ -171,18 +162,15 @@ button {
 .subtitle_heading {
   color: var(--main-text-color);
   background-color: var(--text-bg-color);
-  font-weight: 400;
-  margin-bottom: 0.5px;
+  font-weight: 700;
+  line-height: 23.4px;
 }
 
-.content_with_large {
-  display: grid;
-  gap: 10px;
+.subtitle_heading.point {
+  font-weight: 400;
 }
 
 .advice {
-  color: var(--main-text-color);
-  background-color: var(--text-bg-color);
   margin-bottom: var(--margin-content-heading-bottom);
   font-weight: 700;
 }
@@ -201,7 +189,7 @@ a {
 }
 
 a:hover {
-  text-decoration: underline;
+  border-bottom: solid;
 }
 
 a:focus {
@@ -211,6 +199,7 @@ a:focus {
 /*Кончился основной контент*/
 
 .images {
+  margin-top: 10px;
   display: grid;
   gap: 10px;
 }
@@ -237,5 +226,5 @@ img {
   font-weight: 700;
   line-height: 82.5%;
   color: var(--main-heading-color);
-  font-family: "IBM Plex mono", sans-serif;
+  font-family: var(--font-family-style);
 }

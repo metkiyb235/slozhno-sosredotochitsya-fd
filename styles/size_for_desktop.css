@@ -1,24 +1,10 @@
 @media (width>=1024px) {
-  :root {
-    --height-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
-    --distance-element: 60px;
-    --margin-content-heading-bottom: 0;
-  }
   .rec-indicator {
     position: absolute;
     top: 20px;
     right: 35px;
   }
 
-  .decorated_zone::after {
-    top: 20px;
-    right: 20px;
-  }
-
-  .decorated_zone::before {
-    left: 20px;
-    bottom: 20px;
-  }
   .header {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -43,7 +29,7 @@
     margin-bottom: 10px;
   }
 
-  .text.main_text {
+  .main_text {
     max-width: 491px;
     justify-self: end;
     margin-bottom: 20px;
@@ -61,18 +47,11 @@
   }
 
   /*Конец общих условий*/
-  .greeter_content {
-    display: grid;
-    gap: 10px;
-  }
+
   .content {
     display: grid;
     gap: 70px;
     margin-bottom: 15px;
-  }
-
-  .content_text.greeter {
-    grid-template-columns: min-content 1fr;
   }
 
   .content_heading {
@@ -80,29 +59,20 @@
     margin-right: -40px;
   }
 
-  .subtitle_heading {
-    grid-column: 2;
-    max-height: 23px;
-  }
-
-  .text {
-    grid-column: 2;
-  }
-
   /*Конец 1-ой секции*/
 
-  .content_text.average {
+  .content_text.attention {
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: min-content 1fr;
   }
 
-  .content_heading.average {
+  .content_heading.attention {
     grid-column: 1;
     grid-row: 1;
     display: flex;
   }
 
-  .content_for_fullHD {
+  .cards-list_columns {
     grid-column: 1 / -1;
     grid-row: 2;
     display: grid;
@@ -112,16 +82,16 @@
   }
 
   /*Конец 2-ой секции*/
-  .content_text.ending {
+  .content_text.concentration {
     display: grid;
     grid-template-columns: min-content 1fr;
   }
 
-  .advice.ending {
+  .advice.concentration {
     grid-column: 2;
   }
 
-  .content_heading.ending {
+  .content_heading.concentration {
     grid-column: 1;
     max-width: 315px;
     padding-right: 10px;
@@ -133,10 +103,6 @@
   .content_image {
     padding: 0 10px 0 10px;
     margin-bottom: -15px;
-  }
-
-  .advice.footer {
-    margin-bottom: 20px;
   }
 
   .images {

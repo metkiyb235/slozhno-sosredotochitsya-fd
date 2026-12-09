@@ -1,10 +1,5 @@
-@media (min-width: 768px) and (max-width: 1023.99px) {
-  :root {
-    --height-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
-    --distance-element: 60px;
-    --margin-content-heading-bottom: 0;
-    --margin-content-bottom-text: 0;
-  }
+@media (width>= 768px) {
+
   .rec-indicator {
     position: absolute;
     top: 20px;
@@ -55,17 +50,14 @@
   }
 
   /*Конец общих условий*/
-  .greteer_content {
-    display: grid;
-    gap: 9.5px;
-  }
+
   .content {
     display: grid;
     gap: 70px;
     margin-bottom: 15px;
   }
 
-  .content_text.greeter {
+  .content_text.column_table {
     grid-template-columns: min-content 1fr;
     gap: 10px;
   }
@@ -76,7 +68,6 @@
 
   .subtitle_heading {
     grid-column: 2;
-    max-height: 23px;
   }
 
   .text {
@@ -85,32 +76,34 @@
 
   /*Конец 1-ой секции*/
 
-  .content_heading.average {
+  .content_heading.attention {
     display: grid;
     grid-template-columns: min-content 1fr;
     margin: 0 0 10px 10px;
   }
-  .content_text.average {
+  .content_text.attention {
     padding-left: 0;
   }
 
   /*Конец 2-ой секции*/
-  .content_text.ending {
+  .content_text.concentration {
     display: grid;
     grid-template-columns: min-content 1fr;
   }
 
-  .advice.ending {
+  .advice.concentration {
     grid-column: 2;
   }
 
-  .content_heading.ending {
+  .content_heading.concentration {
     grid-column: 1;
     max-width: 14.75em;
   }
-  .content_with_large {
+  .content_text.greeter .cards-list,
+  .content_text.concentration .cards-list {
     grid-column: 2;
   }
+
   /*Конец последней секции*/
   .content_image {
     padding: 0 10px 0 10px;
@@ -121,7 +114,7 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
   }
-  .advice.footer {
+  .content_image .subtitle_heading {
     margin-bottom: 20px;
   }
 
