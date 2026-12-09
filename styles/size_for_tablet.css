@@ -114,6 +114,7 @@
   /*Конец последней секции*/
   .content_image {
     padding: 0 10px 0 10px;
+    margin-bottom: -15px;
   }
 
   .images {

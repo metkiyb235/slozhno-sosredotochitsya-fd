@@ -10,6 +10,10 @@ body {
   margin: 0 auto;
 }
 
+.page {
+  margin: 0;
+}
+
 html,
 body {
   scrollbar-width: none;
