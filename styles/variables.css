@@ -1,5 +1,6 @@
 :root {
   --bg-image: url(../images/cover-image-dark.png);
+  --bg-color:rgb(0, 0, 40);
   --text-menu-color: #ff0070;
   --main-heading-color: #db00ff;
   --accent-color: #ff0070;

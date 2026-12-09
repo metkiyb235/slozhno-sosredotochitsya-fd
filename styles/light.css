@@ -1,5 +1,6 @@
 :root.theme-light {
   --bg-image: url(../images/cover-image-light.png);
+  --bg-color: #fff1f7;;
   --text-menu-color: #353430;
   --main-heading-color: #ffc2e6;
   --accent-color: #ff8dcb;
@@ -16,6 +17,7 @@
 @media (prefers-color-scheme: light) {
   :root {
     --bg-image: url(../images/cover-image-light.png);
+    --bg-color: #fff1f7;
     --text-menu-color: #353430;
     --main-heading-color: #ffc2e6;
     --accent-color: #ff8dcb;

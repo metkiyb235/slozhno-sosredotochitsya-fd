@@ -1,11 +1,16 @@
 /* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
 
+body,
+.page {
+  margin: 0;
+}
+
 .page {
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
   background-image: var(--bg-image);
   background-attachment: fixed;
   background-position: center;
-  background-color: rgb(0, 0, 40);
+  background-color: var(--bg-color);
   display: grid;
   gap: var(--distance-element);
   padding: 0 10px 0 10px;
@@ -25,8 +30,6 @@ button {
   align-items: center;
   min-height: 668px;
   height: 100vh;
-  height: 100dvh;
-  box-sizing: border-box;
 }
 
 .rec-indicator {
@@ -84,7 +87,7 @@ button {
 
 .header__theme-menu {
   justify-self: end;
-  align-self: center;
+  align-self: end;
 }
 
 .header__theme-menu-list {
@@ -121,7 +124,7 @@ button {
   font-size: var(--height-size);
   text-shadow: 4px 4px 0 var(--accent-color);
   font-weight: 700;
-  line-height: 83%;
+  line-height: 82.5%;
   color: var(--main-heading-color);
 }
 
@@ -172,6 +175,7 @@ button {
   color: var(--main-text-color);
   background-color: var(--text-bg-color);
   font-weight: 400;
+  margin-bottom: 0.5px;
 }
 
 .content_with_large {
@@ -183,6 +187,7 @@ button {
   color: var(--main-text-color);
   background-color: var(--text-bg-color);
   margin-bottom: var(--margin-content-heading-bottom);
+  font-weight: 700;
 }
 
 .text {
@@ -224,10 +229,8 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 100vh;
-  min-height: 100dvh;
-  padding: 10px;
-  box-sizing: border-box;
+  min-height: 668px;
+  height: 100vh;
   padding: 0;
 }
 
@@ -235,7 +238,7 @@ img {
   font-size: var(--height-size);
   text-shadow: 2px 2px 0 var(--accent-color);
   font-weight: 700;
-  line-height: 83%;
+  line-height: 82.5%;
   color: var(--main-heading-color);
   font-family: "IBM Plex mono", sans-serif;
 }
