@@ -14,14 +14,6 @@
 .content_end {
   padding-inline: 10px;
 }
-.rec-indicator,
-.header__theme-menu-button,
-.subtitle_heading,
-.text,
-.content_heading {
-  font-size: 18px;
-  font-family: var(--font-family-style);
-}
 
 .header {
   display: grid;
@@ -33,6 +25,8 @@
 
 .rec-indicator {
   position: absolute;
+  font-size: 18px;
+  font-family: var(--font-family-style);
   top: 10px;
   right: 25px;
   font-weight: 400;
@@ -101,6 +95,8 @@
   border: var(--text-menu-color);
   padding: 1.5px 13px;
   cursor: pointer;
+  font-size: 18px;
+  font-family: var(--font-family-style);
 }
 
 .header__theme-menu-button_active {
@@ -142,12 +138,6 @@
   margin-bottom: var(--margin-content-bottom-text);
 }
 
-.cards-list,
-.content_text.concentration,
-.content_text.attention {
-  gap: 10px;
-}
-
 .card {
   display: grid;
   gap: 10px;
@@ -157,6 +147,8 @@
   color: var(--content-heading-color);
   margin-bottom: var(--margin-content-heading-bottom);
   font-weight: 700;
+  font-size: 18px;
+  font-family: var(--font-family-style);
 }
 
 .subtitle_heading {
@@ -164,6 +156,8 @@
   background-color: var(--text-bg-color);
   font-weight: 700;
   line-height: 23.4px;
+  font-size: 18px;
+  font-family: var(--font-family-style);
 }
 
 .subtitle_heading.point {
@@ -180,6 +174,8 @@
   font-weight: 400;
   line-height: 23.4px;
   margin-bottom: 10px;
+  font-size: 18px;
+  font-family: var(--font-family-style);
 }
 
 a {
@@ -189,7 +185,7 @@ a {
 }
 
 a:hover {
-  border-bottom: solid;
+  border-bottom: 1px solid currentColor;
 }
 
 a:focus {
